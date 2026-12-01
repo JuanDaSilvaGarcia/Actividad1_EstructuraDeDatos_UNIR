@@ -1,20 +1,8 @@
-# Solo se sube lo necesario para la entrega: el código Java y la memoria en PDF.
-# Se ignora todo y después se permiten explícitamente las rutas de la entrega.
 *
-
-# Permitir recorrer las carpetas (necesario para poder incluir lo que hay dentro)
 !*/
-
-# Código fuente
 !Proyecto/src/**/*.java
-
-# Memoria
-!Memoria_*.pdf
-
-# Este archivo
+!*.pdf
 !.gitignore
-
-# Por si acaso: nunca subir compilados ni metadatos del IDE
 Proyecto/bin/
 *.class
 .settings/
